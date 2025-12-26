@@ -1,0 +1,11 @@
+file,bad_chars,missing_headings,mini_quiz_count,has_7_minute_mission,risky_terms,tool_name,hook_line_count,has_tool_transition,hard_locale_hits,soft_locale_hits
+manuscript\chapters\ch01.md,0,### 2.3 Why this works|### 2.4 How to do it|## 4) Workbook Pages,4,True,,Missing,7,False,0,0
+manuscript\chapters\ch02.md,0,,5,True,,Interval Ladder,8,True,0,0
+manuscript\chapters\ch03.md,0,,5,True,,Recall Sprint Deck,9,True,0,0
+manuscript\chapters\ch04.md,0,,5,True,,Shuffle Grid,8,True,0,1
+manuscript\chapters\ch05.md,0,,5,True,,Mirror Map,8,True,0,0
+manuscript\chapters\ch06.md,0,,5,True,,Launchpad Ritual,8,True,0,0
+manuscript\chapters\ch07.md,0,,5,True,,Spark Loop,8,True,0,0
+manuscript\chapters\ch08.md,0,,5,True,,Relay Script,8,True,0,1
+manuscript\chapters\ch09.md,0,,5,True,,Calm Clock,8,True,0,2
+manuscript\chapters\ch10.md,0,,5,True,,Orbit Review,7,True,0,0

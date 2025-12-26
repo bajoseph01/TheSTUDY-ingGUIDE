@@ -1,0 +1,6 @@
+# QA Fixpass — Reedsy Stop-Ship (2025-12-26)
+- Built a new stop-ship gate (`python tools/reedsy_stopship.py`) that fails when any manuscript line contains `TODO`, `TK`, `[INSERT]`, `coming soon`, `placeholder`, or a standalone ellipsis, and that confirms Chapter 1 references Chapters 2/3/4 with the prescribed tool names. The gate is now called automatically from `tools/build_reedsy_import.ps1`.
+- Updated `tools/build_reedsy_import.ps1` already to (a) strip YAML front matter before each chapter gets concatenated, (b) log the resolved Pandoc path during this run, (c) rely on `$env:PANDOC` or `$env:LOCALAPPDATA\Pandoc\pandoc.exe`, and (d) build the DOCX via `& $pandocExe ...`.
+- Rebuilt `exports/The STUDY(ing) Guide.docx` (new file in `exports/`); no new placeholders or cross-ref mismatches were reported.
+- Re-ran `python qa_scan.py` so `logs/QA_REPORT_2025-12-26.md` and `logs/QA_SUMMARY_2025-12-26.csv` now reflect the refreshed chapters + locale lock checks.
+- Typography artefacts: none surfaced during this automated pass; if any appear in downstream proofing, start by comparing the `_reedsy_import.md` intermediate (no YAML, normal headings) and adjust Pandoc flags (`--highlight-style`, `--reference-doc`) rather than reworking content.
