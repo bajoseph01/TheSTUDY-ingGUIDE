@@ -1,0 +1,27 @@
+{
+  "hard_bans": [
+    {"pattern": "\\bgallons?\\b", "replacement": "litre(s)/2-litre bottle"},
+    {"pattern": "\\binches?\\b", "replacement": "cm"},
+    {"pattern": "\\bfeet\\b", "replacement": "m"},
+    {"pattern": "\\byards?\\b", "replacement": "m"},
+    {"pattern": "\\bmiles?\\b", "replacement": "km"},
+    {"pattern": "\\bpounds?\\b", "replacement": "kg"},
+    {"pattern": "\\blb(?:s)?\\b", "replacement": "kg"},
+    {"pattern": "\\bounces?\\b", "replacement": "g"},
+    {"pattern": "\\bFahrenheit\\b", "replacement": "Celsius"},
+    {"pattern": "\\$", "replacement": "R"}
+  ],
+  "soft_flags": [
+    {"pattern": "\\bmath\\b", "replacement": "maths"},
+    {"pattern": "\\bcolor\\b", "replacement": "colour"},
+    {"pattern": "\\bfavorite\\b", "replacement": "favourite"},
+    {"pattern": "\\bcenter\\b", "replacement": "centre"},
+    {"pattern": "\\borganize\\b", "replacement": "organise"},
+    {"pattern": "\\bsidewalk\\b", "replacement": "pavement"},
+    {"pattern": "\\belevator\\b", "replacement": "lift"},
+    {"pattern": "\\bapartment\\b", "replacement": "flat"},
+    {"pattern": "\\bdiaper\\b", "replacement": "nappy"},
+    {"pattern": "\\btrash\\b", "replacement": "rubbish/bin"},
+    {"pattern": "\\bflashlight\\b", "replacement": "torch"}
+  ]
+}

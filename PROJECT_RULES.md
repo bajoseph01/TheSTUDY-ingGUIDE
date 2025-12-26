@@ -31,3 +31,11 @@
 ## Safety
 - Do not invent citations or sources. If a reference is uncertain, add `TODO` with what needs verification instead of guessing.
 - Flag knowledge gaps explicitly so future revisions can resolve them.
+## Full Access Safety Protocol (always)
+- Scope: operate only inside this repo. Do not access other folders.
+- No network actions unless I explicitly say: "ALLOW NETWORK".
+- Never edit: /exports/*
+- Do not modify /templates/* unless I explicitly request.
+- For any change: (1) state plan + files to edit, (2) apply changes, (3) summarize what changed.
+- Prefer small, reversible edits; do not mass-rewrite without asking.
+- After each completed task, propose the exact git commands to commit.

@@ -1,0 +1,24 @@
+﻿#!/bin/sh
+# Block commits that change protected folders unless explicitly allowed.
+
+changed="$(git diff --cached --name-only)"
+
+# Always block exports edits
+echo "$changed" | grep -E '^exports/' >/dev/null 2>&1
+if [ $? -eq 0 ]; then
+  echo " Commit blocked: changes detected in /exports/. Treat exports as read-only."
+  echo "   Remove those changes or move exports elsewhere."
+  exit 1
+fi
+
+# Block templates edits unless override file exists
+echo "$changed" | grep -E '^templates/' >/dev/null 2>&1
+if [ $? -eq 0 ]; then
+  if [ ! -f ALLOW_TEMPLATE_EDITS ]; then
+    echo " Commit blocked: changes detected in /templates/."
+    echo "   If intentional, create a file named ALLOW_TEMPLATE_EDITS and try again."
+    exit 1
+  fi
+fi
+
+exit 0

@@ -1,0 +1,8 @@
+# Build artifacts
+exports/*.docx
+exports/*.pdf
+exports/_reedsy_import.md
+
+# Python cache
+__pycache__/
+tools/__pycache__/
